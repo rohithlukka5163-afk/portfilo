@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 3123 >> stream
+0.15 0.35 0.85 RG 1.2 w 54 696 m 558 696 l S
+BT /F2 20 Tf 0.08 0.09 0.12 rg 54 745 Td (ROHITH LUKKA) Tj ET
+BT /F1 11 Tf 0.08 0.09 0.12 rg 54 725 Td (B.Tech Information Technology \(3rd Year\) | Aspiring Full Stack Developer) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 708 Td (Email: rohithlukka5163@gmail.com   |   Phone: +91 7386781956   |   Guntur, India) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 54 676 Td (PROFILE) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 658 Td (3rd-year B.Tech Information Technology student at R.V.R. & J.C. College of Engineering with a strong) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 644 Td (foundation in programming, web development, and problem-solving. Passionate about building) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 630 Td (modern digital experiences and practical solutions to real-world engineering challenges.) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 54 598 Td (EDUCATION) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 580 Td (B.Tech - Information Technology \(3rd Year Student\)) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 565 Td (R.V.R. & J.C. College of Engineering, Guntur, India \(2024 - Present\)) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 54 533 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 515 Td (Programming: Python, Java, C) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 500 Td (Frontend: HTML, CSS, JavaScript, React.js) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 485 Td (Backend & Database: Node.js, Express.js, Firebase, SQL) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 470 Td (Tools: Git, GitHub, VS Code) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 54 438 Td (PROJECTS) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 420 Td (1. Automatic Streetlight System \(Arduino UNO, LDR Sensor, PIR Sensor\)) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 406 Td (   Automated dusk-to-dawn and motion-activated lighting control to minimize energy consumption.) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 386 Td (2. Weather Dashboard \(HTML, CSS, JavaScript, Weather API\)) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 372 Td (   Responsive meteorological dashboard displaying real-time weather telemetry via API integration.) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 352 Td (3. To-Do List Application \(JavaScript, Local Storage\)) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 338 Td (   Client-side task manager with persistent browser Local Storage state and filtering.) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 318 Td (4. Smart Helmet with Spectacle Support and Anti-Fog Ventilation System) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 304 Td (   Ergonomic rider helmet concept featuring temple relief padding and anti-fog airflow channels.) Tj ET
+BT /F2 10.5 Tf 0.08 0.09 0.12 rg 54 284 Td (5. Personal Portfolio Website \(React.js, Tailwind CSS, Framer Motion\)) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.12 rg 54 270 Td (   Modern, responsive, accessible developer portfolio showcasing projects and technical skills.) Tj ET
+BT /F2 12 Tf 0.08 0.09 0.12 rg 54 238 Td (LANGUAGES & INTERESTS) Tj ET
+BT /F1 10 Tf 0.08 0.09 0.12 rg 54 220 Td (Languages: English, Telugu   |   Interests: Full Stack Web, Cricket, Listening to Music) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3570
+%%EOF
